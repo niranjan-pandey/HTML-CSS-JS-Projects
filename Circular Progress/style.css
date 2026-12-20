@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+
+:root {
+     font-size: 62.5%;
+}
+
+* {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+     font-size: 1.6rem;
+     font-family: 'Poppins', sans-serif;
+}
+
+body {
+     background: #7d2ae8;
+     height: 100vh;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+}
+
+.container {
+     width: 42rem;
+     padding: 5rem 0;
+     background: #fff;
+     border-radius: 1rem;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+}
+
+.container .circular-progress {
+     position: relative;
+     height: 25rem;
+     width: 25rem;
+     border-radius: 50%;
+     background: conic-gradient(#7d2ae8 3.6deg, #ededed 0deg);
+     display: flex;
+     justify-content: center;
+     align-items: center;
+}
+
+.circular-progress::before {
+     content: "";
+     position: absolute;
+     height: 21rem;
+     width: 21rem;
+     border-radius: 50%;
+     background: #fff;
+}
+
+.progress-value {
+     z-index: 1;
+     font-size: 4rem;
+     font-weight: 600;
+     color: #7d2ae8;
+}
+
+.container .text {
+     margin-top: 2rem;
+     font-size: 3rem;
+     font-weight: 500;
+     color: #606070;
+}
