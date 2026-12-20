@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+
+:root {
+     font-size: 62.5%;
+}
+
+* {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+     font-family: 'Poppins', sans-serif;
+     font-size: 1.6rem;
+}
+
+body {
+     background: #002339;
+     color: #fff;
+}
+
+.container {
+     margin: 12%;
+     max-width: 70rem;
+     width: 90%;
+}
+
+.display {
+     width: 100%;
+     margin-top: 5rem;
+     margin-bottom: 3rem;
+     background: #fff;
+     color: #333;
+     display: flex;
+     align-items: center;
+     justify-content: space-between;
+     padding: 2.6rem 2rem;
+     border-radius: 0.5rem;
+}
+
+.container h1 {
+     font-weight: 500;
+     font-size: 4.5rem;
+}
+
+.container h1 span {
+     font-weight: 500;
+     font-size: 4.5rem;
+     color: #019f55;
+     border-bottom: 0.4rem solid #019f55;
+     padding-bottom: 0.7rem;
+}
+
+.display img {
+     width: 3rem;
+     cursor: pointer;
+}
+
+.display input {
+     border: 0;
+     outline: 0;
+     font-size: 2.4rem;
+}
+
+.container button img {
+     width: 2rem;
+     margin: 1rem;
+}
+
+.container button {
+     border: 0;
+     outline: 0;
+     background: #019f55;
+     color: #fff;
+     font-size: 2rem;
+     font-weight: 300;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     padding: 1rem 2.2rem;
+     border-radius: 0.5rem;
+     cursor: pointer;
+}
