@@ -15,5 +15,3 @@ This repository contains a collection of beginner-friendly web development proje
 - Practice DOM manipulation and event handling.
 - Build interactive and responsive websites.
 - Develop practical web development experience.
-
-⭐ If you find this repository useful, feel free to give it a star!
